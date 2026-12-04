@@ -1,0 +1,98 @@
+﻿district,excel_name,best_osm_guess,score
+Raigad,ACTREC hospital,Mhatre Hospital,0.67
+Bhandara,DH Bhandara,"Rural Hospital, Lakhandur",0.59
+Gadchiroli,DH Gadchiroli,"Government Hospital, Asaralli",0.44
+Nandurbar,DH Nandurbar,Nandurbar Hospital Pvt Ltd,0.69
+Pune,DH Pune,"Om Hospital, Pune",0.73
+Thane,GH Bharatratna Pandit Bhimsen Joshi Hospital,Mahatma Gandhi Missions Hospital,0.51
+Mumbai City,GH Malavani,Lelavati Hospital,0.62
+Parbhani,Ortho Hospital,"Rural Hospital, Bori",0.44
+Gadchiroli,RH Aashti (Gad.),"Rural Hospital, Asti",0.57
+Bhandara,RH Adyal,Kawale Hospital,0.55
+Hingoli,RH Akhada Balapur,Civil Hospital Jawla Bazar,0.56
+Wardha,RH Ashti,Aashtha Hospital,0.67
+Sangli,RH Atpadi,Pardeshi Hospital,0.57
+Hingoli,RH Aundha,Madhav Hospital,0.67
+Thane,RH Badlapur,SDH Shahapur,0.62
+Nashik,RH Barhe,Gare Hospital,0.67
+Sangli,RH Belanki,Banshankari Hospital,0.56
+Akola,RH Chatari,Chaudhary Hospital,0.62
+Amravati,RH Churni,"SDH, Dharni",0.67
+Kolhapur,RH Dattawad,Athaayu Hospital,0.53
+Wardha,RH Deoli,"Government Hospital, Nandori",0.5
+Gondia,RH Deori,Goverment Hospital Deori,0.5
+Latur,RH Devani,"Rural Hospital, Deoni",0.73
+Amravati,RH Dhaman Gaon Railway,Government Hospital Dhamangaon,0.69
+Nashik,RH Dodi Budruk,Rural Hospital Dodi,0.53
+Yavatmal,RH Ghatanji,Government Hospital Karanji,0.67
+Ahilyanagar,RH Ghodegaon,"Government Hospital, Deulgaon",0.71
+Nandurbar,RH Jamana Nbar,"Rural Hospital, Khandbara",0.5
+Yavatmal,RH Kalamb,Al-Habib Hospital,0.57
+Pune,RH Kane phata,Karne Hospital Pvt Ltd,0.61
+Thane,RH Khardi,Kaveri Hospital,0.67
+Satara,RH Mahabaleshwar,Ahireshwar Hospital,0.7
+Parbhani,RH Manvat,Man Hospital,0.67
+Bhandara,RH Mohadi,"Regional Hospital, Mohadi",0.57
+Palghar,RH Mokhada,Dhada Hospital,0.67
+Nagpur,RH Mouda,Choudhary Hospital,0.57
+Jalna,RH Ner (Jalna),"District Hospital, Jalna",0.71
+Yavatmal,RH Ner(Yeotmal),"Shree Hospital, Yavatmal",0.56
+Ahilyanagar,RH Nevasa,Varad Hospital,0.55
+Pune,RH Nhawara,"Rural Hospital, Nhavare",0.71
+Palghar,RH Palghar,Alhad Hospital,0.67
+Nashik,RH Peth,"Rural Hospital, Peint",0.67
+Satara,RH Pimpoda,"Rural Hospital, Medha",0.5
+Ratnagiri,RH Raipatan,Raipatan Goverment Hospital,0.62
+Yavatmal,RH Rajagon,"Rural Hospital, Ralegaon",0.67
+Ahilyanagar,RH Rajur (Ahmdabad),"Pawar Hospital, Ahmednagar",0.6
+Jalna,RH Rajur (Jalna),"Goyal Hospital, Jalna",0.64
+Chandrapur,RH Rajura(Chandrapur),Chandrapur government hospital,0.74
+Yavatmal,RH Savna,"Rural Hospital, Sawana",0.73
+Chandrapur,RH Sawali,"Rural Hospital, Saoli",0.73
+Wardha,RH Selu (Wardha),"Sushrut Hospital, Wardha",0.72
+Solapur,RH Shetphal,Shri Vithal Hospital,0.63
+Ahilyanagar,RH Shevgaon,"Government Hospital, Kshirasgaon",0.63
+Nashik,RH Sinnar,Rural Hospital Girnare,0.62
+Ahilyanagar,RH Taharabad,Meherabad Hospital,0.67
+Sindhudurg,RH Vaibhavvadi,"Rural Hospital, Varavade",0.63
+Palghar,RH Virar,Vaitarna Hospital,0.62
+Gadchiroli,RH Wadsa Desaiganj,Rural Hospital Wadsa,0.5
+Ahilyanagar,RH Wambori,Tamboli Hospital,0.71
+Yavatmal,RH Wani (Yeotmal),"Sai Krupa Hospital, Yavatmal",0.53
+Raigad,RH mahad and trauma unit,Sai Samarth Hospital Accident & Trauma Care Centre,0.53
+Raigad,RH uran,Suprama hospital,0.55
+Amravati,Regional Referral Hospital Amravati,Navjeevan Hospital - Amravati,0.64
+Nashik,Regional Referral Hospital Nashik,"Arihant Hospital, Nashik",0.53
+Yavatmal,S D H Umerkhed,"Rural Hospital, Umarkhed",0.64
+Amravati,SDH (100 ) Achalpur,"Sub-District Hosptial, Achalpur",0.62
+Thane,SDH (100) Bhiwandi,"Ashirwad Hospital, Bhiwandi",0.62
+Beed,SDH (100) Kaij,Sub-District Hospital Kaij,0.67
+Hingoli,SDH (100) Kalmanuri,"Government Hospital, Kalamnuri",0.73
+Sindhudurg,SDH (100) Kankawali,SDH Kankavli,0.67
+Satara,SDH (100) Karad,Sub-District Hospital Karad,0.71
+Beed,SDH (100) Parali,SUB-District Hospital Parli,0.67
+Dharashiv,SDH (100) Tuljapur,"Govt hospital, mulaj",0.35
+Dharashiv,SDH (100) Umerga,"SDH, Omerga",0.62
+Nashik,SDH (100) Yeola,Yeola Rural Hospital,0.71
+Jalna,SDH (50) Ambad,Ambika Hospital,0.57
+Thane,SDH (50) Ambarnath (Chaya Hosp),Samartha Hospital,0.45
+Wardha,SDH (50) Arvi,Sub-District Hospital Arvi,0.73
+Pune,SDH (50) Bhor,Sub District Hospital Bhor,0.73
+Nashik,SDH (50) Chandwad,SDH Chandvad,0.74
+Nanded,SDH (50) Deglur,"Sub District Hospital, Degloor",0.62
+Kolhapur,SDH (50) Gandhinagar colony,"Civil Sub Hospital, Gandhinagar",0.69
+Dharashiv,SDH (50) Kalamb,Rural Hospital Kallam,0.67
+Ahilyanagar,SDH (50) Karjat Nagar,"Saraswati Hospital, Ahmednagar",0.57
+Palghar,SDH (50) Kasa,"SDH, Kasa",0.73
+Chandrapur,SDH (50) Mul,SDH Mul,0.67
+Ahilyanagar,SDH (50) Pathardi,S.D.H.Pathardi,0.72
+Chhatrapati Sambhajinagar,SDH (50) Pusad,"Government Hospital, Palod",0.46
+Bhandara,SDH (50) Sakoli,"Government Hospital, Soni",0.46
+Parbhani,SDH (50) Sellu,SDH selu,0.67
+Kolhapur,SDH (50) Services hospital Kasba Bawada,Rural Hospital Gaganbawada,0.46
+Washim,SDH Karanja (Washim),"Sub-District Hospital, Karanja",0.67
+Raigad,SHD 100 panvel raigad,"Sanjeevan Hospital, Raigarh",0.53
+Amravati,WH Achalpur,"Sub-District Hosptial, Achalpur",0.71
+Beed,WH Savargaon Ambejogai,"Government Hospital, Savargaon",0.58
+Washim,WH Washim (100 ),"District Civil Hospital, Washim",0.63
+Gadchiroli,Women and Child hospital Gadchiroli,Women Health Care Center,0.51
